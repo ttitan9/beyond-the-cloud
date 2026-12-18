@@ -1,0 +1,4 @@
+site,locality,operator,stage,gross_water_kL_day,potable_kL_day,power_MVA,cement_t,steel_bars_t,sand_m3,aggregate_m3,bricks_count,form1_sections,source
+HYD01,Nandigama,Microsoft,proposed,66,5,157,13500,2700,23000,29000,7400000,2.2/2.4/2.6,https://environmentclearance.nic.in/state/Form_8A_PDF.aspx?pid=198143&prono=SIA%2FTG%2FMIS%2F252577%2F2022
+HYD04,Shadnagar,Microsoft,proposed,96,5,78.5,11000,2200,18600,23500,6000000,2.2/2.4/2.6,https://environmentclearance.nic.in/state/Form_8A_PDF.aspx?pid=195399&prono=SIA%2FTG%2FMIS%2F246549%2F2021
+HYD11,Chandenvelly,Microsoft,proposed,314,5,157,11500,2300,19000,24000,6200000,2.2/2.4/2.6,https://environmentclearance.nic.in/state/Form_8A_PDF.aspx?pid=199022&prono=SIA%2FTG%2FMIS%2F255979%2F2022
